@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Launcher icon monochrome layer (Android 13+ themed icons). The launcher
+    uses only the alpha channel and tints it, so colours here don't matter.
+    Same geometry as ic_launcher_foreground.xml: the front card becomes an
+    outline, and the back card is clipped away around it (the clip path's
+    second contour runs the other way, which makes it a hole) so the two
+    never overlap.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- The next card, behind, minus the front card plus a 2dp gap. -->
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:rotation="-10">
+        <clip-path android:pathData="M-60,-60H168V168H-60Z M39,26A7,7 0,0 0,32 33V75A7,7 0,0 0,39 82H69A7,7 0,0 0,76 75V33A7,7 0,0 0,69 26Z" />
+        <group
+            android:pivotX="54"
+            android:pivotY="54"
+            android:rotation="19">
+            <path
+                android:fillAlpha="0.45"
+                android:fillColor="#FFFFFF"
+                android:pathData="M39,28H69A5,5 0,0 1,74 33V75A5,5 0,0 1,69 80H39A5,5 0,0 1,34 75V33A5,5 0,0 1,39 28Z" />
+        </group>
+    </group>
+
+    <!-- The card being swiped, as an outline. -->
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:rotation="-10">
+        <path
+            android:pathData="M39.25,29.25H68.75A4,4 0,0 1,72.75 33.25V74.75A4,4 0,0 1,68.75 78.75H39.25A4,4 0,0 1,35.25 74.75V33.25A4,4 0,0 1,39.25 29.25Z"
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="2.5" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M41.5,35H66.5A1.5,1.5 0,0 1,68 36.5V38.5A1.5,1.5 0,0 1,66.5 40H41.5A1.5,1.5 0,0 1,40 38.5V36.5A1.5,1.5 0,0 1,41.5 35Z M41.5,43H58.5A1.5,1.5 0,0 1,60 44.5V46.5A1.5,1.5 0,0 1,58.5 48H41.5A1.5,1.5 0,0 1,40 46.5V44.5A1.5,1.5 0,0 1,41.5 43Z" />
+        <path
+            android:fillAlpha="0.7"
+            android:fillColor="#FFFFFF"
+            android:pathData="M41.1,56H66.9A1.1,1.1 0,0 1,66.9 58.2H41.1A1.1,1.1 0,0 1,41.1 56Z M41.1,62H66.9A1.1,1.1 0,0 1,66.9 64.2H41.1A1.1,1.1 0,0 1,41.1 62Z M41.1,68H55.9A1.1,1.1 0,0 1,55.9 70.2H41.1A1.1,1.1 0,0 1,41.1 68Z" />
+    </group>
+</vector>
